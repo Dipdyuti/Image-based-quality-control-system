@@ -1,1 +1,2 @@
 # Image-based-quality-control-system
+This project presents an automated defect detection system for smart manufacturing using the YOLOv8 object detection framework. The model is trained on annotated product images to identify and localize defects in real time using deep learning and computer vision techniques. The system aims to improve industrial quality inspection by reducing manual errors, increasing efficiency, and supporting Industry 4.0 automation practices.
